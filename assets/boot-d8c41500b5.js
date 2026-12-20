@@ -11,6 +11,9 @@
   var force = /[?&]boot-erreur(&|$)/.test(location.search);
   var CLE_COMPAT = 'the-moon:rendu-compat';
   var CLE_ESSAIS = 'the-moon:boot-essais';
+  var CLE_RAISON = 'the-moon:rendu-raison';
+  /** sessionStorage : un rechargement automatique après une perte de contexte a déjà eu lieu dans cet onglet. */
+  var CLE_RECHARGE_PERTE = 'the-moon:recharge-perte';
   var erreurs = [];
   var affiche = false;
   var racine = document.documentElement;
@@ -38,16 +41,43 @@
     noter(r && r.message ? r.message : r);
     if (!pret()) setTimeout(function () { if (!pret()) montrer('Le jeu a rencontré une erreur au démarrage.'); }, DELAI_ERREUR);
   });
-  // Contexte WebGL perdu (mémoire graphique saturée, pilote réinitialisé) : s'il ne revient pas, on le dit.
-  // Un canvas retiré de la page (rendu libéré exprès : forceContextLoss) ne compte pas.
+  // Contexte WebGL perdu (mémoire graphique saturée, pilote réinitialisé). Canvas du monde (data-rendu, renderer.ts) en
+  // rendu complet ou en compatibilité : compatibilité MAXIMALE mémorisée et rechargement automatique, UNE fois par
+  // onglet (garde-fou sessionStorage, ou ?compat=2 si le stockage manque) ; l'écran d'erreur ne vient qu'au 2e échec.
+  // Un canvas retiré de la page (rendu libéré exprès : forceContextLoss) ne compte pas ; le fond 3D du menu non plus.
   var perdu = false;
+  var recharge = false;
+  function rechargerEnCompatMax(c) {
+    if (!c || !c.isConnected || !c.dataset || !c.dataset.rendu) return false;
+    if (/[?&]compat=(0|2)(&|$)/.test(location.search)) return false; // rendu imposé par l'adresse (essais), ou déjà au plus bas
+    if ((racine.getAttribute('data-moon-compat') || lireCompat() || '0') === '2') return false;
+    try { if (sessionStorage.getItem(CLE_RECHARGE_PERTE)) return false; } catch (e) { /* sans stockage : l'adresse sert de garde-fou */ }
+    var memorise = false;
+    try {
+      localStorage.setItem(CLE_COMPAT, '2');
+      localStorage.setItem(CLE_RAISON, 'perte-contexte');
+      memorise = localStorage.getItem(CLE_COMPAT) === '2';
+    } catch (e) { /* stockage indisponible */ }
+    var garde = false;
+    try { sessionStorage.setItem(CLE_RECHARGE_PERTE, '1'); garde = true; } catch (e) { /* rien */ }
+    recharge = true;
+    if (memorise && garde) location.reload();
+    else {
+      var q = location.search.replace(/^\?/, '').split('&').filter(function (x) { return x && !/^compat(=|$)/.test(x); });
+      q.push('compat=2');
+      location.replace(location.pathname + '?' + q.join('&') + location.hash);
+    }
+    return true;
+  }
   window.addEventListener('webglcontextlost', function (e) {
     var c = e.target;
     perdu = true;
+    if (recharge) return;
+    try { if (rechargerEnCompatMax(c)) return; } catch (err) { /* on retombe sur l'écran d'erreur */ }
     setTimeout(function () {
       if (!perdu || !c || !c.isConnected) return;
       noter('Contexte graphique WebGL perdu (mémoire graphique saturée ?)');
-      montrer('L’affichage 3D s’est arrêté.');
+      if (!recharge) montrer('L’affichage 3D s’est arrêté.');
     }, 5000);
   }, true);
   window.addEventListener('webglcontextrestored', function () { perdu = false; }, true);
@@ -78,7 +108,9 @@
     } catch (e) {
       l.push('WebGL : erreur (' + (e && e.message) + ')');
     }
-    l.push('Mémoire : ' + (navigator.deviceMemory ? navigator.deviceMemory + ' Go' : 'inconnue') + ' · Écran : ' + screen.width + ' × ' + screen.height + ' (×' + (window.devicePixelRatio || 1) + ')');
+    l.push('Mémoire : ' + (navigator.deviceMemory ? navigator.deviceMemory + ' Go' : 'inconnue') + ' (deviceMemory=' + navigator.deviceMemory + ', cœurs=' + navigator.hardwareConcurrency + ') · Écran : ' + screen.width + ' × ' + screen.height + ' (×' + (window.devicePixelRatio || 1) + ')');
+    l.push('Jeu : textures=' + (racine.getAttribute('data-moon-textures') || '?') + ' géométries=' + (racine.getAttribute('data-moon-geometries') || '?') + ' · niveau de rendu choisi=' + (racine.getAttribute('data-moon-compat') || lireCompat() || '0') + ' · raison=' + (racine.getAttribute('data-moon-raison') || raisonStockee() || 'aucune'));
+    l.push('Mémoire GPU/onglets : fermez les autres onglets (la mémoire graphique est partagée entre eux).');
     l.push('Manette : ' + (navigator.getGamepads ? 'API présente' : 'API absente'));
     return l;
   }
@@ -108,6 +140,9 @@
     ecouterManette();
   }
 
+  function raisonStockee() {
+    try { return localStorage.getItem(CLE_RAISON); } catch (e) { return null; }
+  }
   function lireCompat() {
     try { return localStorage.getItem(CLE_COMPAT); } catch (e) { return null; }
   }
@@ -156,6 +191,11 @@
       affiche = false;
     }
     try { sessionStorage.removeItem(CLE_ESSAIS); } catch (e) { /* rien */ }
+  };
+  // Le jeu n'obtient aucun contexte WebGL (src/game/renderer.ts : MESSAGE_SANS_CONTEXTE) : écran d'erreur tout de suite.
+  window.__moonBootErreur = function (msg) {
+    noter(msg);
+    montrer('Mémoire graphique épuisée.');
   };
   // Essais : `?boot-erreur` force l'écran (vérification de son affichage).
   if (force) {
