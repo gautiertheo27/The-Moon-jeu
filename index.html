@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-moon-version="0.9.3" style="background:#04060c;color-scheme:dark">
   <head>
     <meta charset="UTF-8" />
     <!--
@@ -20,15 +20,40 @@
     <title>THE MOON</title>
     <meta name="description" content="Jeu coopératif en ligne jusqu'à 16 joueurs : nettoyez la Lune, une brosse à dents à la fois." />
     <style>
-      html, body { margin: 0; height: 100%; background: #04060c; overflow: hidden; }
-      #monde { position: fixed; inset: 0; }
+      html, body { margin: 0; height: 100%; background: #04060c; overflow: hidden; color-scheme: dark; }
+      #monde { position: fixed; inset: 0; background: #04060c; }
+      /* Écran d'erreur de démarrage (public/boot.js) : lisible sur un téléviseur, sans dépendre du jeu ni de ses styles. */
+      #boot-erreur { position: fixed; inset: 0; z-index: 2147483000; display: none; align-items: center; justify-content: center;
+        box-sizing: border-box; padding: 5vh 5vw; background: #070b16; color: #ece9e1; font: 24px/1.4 "Segoe UI", system-ui, sans-serif; }
+      #boot-erreur[hidden] { display: none !important; }
+      #boot-erreur .boot-cadre { width: 100%; max-width: 1500px; max-height: 90vh; overflow: auto; border-left: 6px solid #ff7a1a; padding: 0 0 0 1.2em; }
+      #boot-erreur h1 { margin: 0 0 0.3em; font-size: 1.7em; color: #fff; }
+      #boot-erreur p { margin: 0 0 0.8em; }
+      #boot-erreur pre { margin: 0 0 1em; padding: 0.8em 1em; white-space: pre-wrap; word-break: break-word; background: #0d1424;
+        border: 1px solid #2a3550; font: 18px/1.45 Consolas, "Courier New", monospace; color: #cfe3ff; max-height: 42vh; overflow: auto; }
+      #boot-erreur .boot-actions { display: flex; flex-wrap: wrap; gap: 0.8em; }
+      #boot-erreur button { font: inherit; font-weight: 700; padding: 0.55em 1.2em; border: 3px solid #ece9e1; background: #121a2c; color: #fff; cursor: pointer; }
+      #boot-erreur button:focus, #boot-erreur button:hover { border-color: #ff7a1a; outline: 3px solid #ff7a1a; outline-offset: 2px; }
+      #boot-erreur .boot-touche { display: inline-block; min-width: 1.5em; margin-right: 0.4em; border-radius: 50%; color: #000; text-align: center; }
     </style>
+    <script src="./boot.js"></script>
     <link rel="icon" href="./icons/logo.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
-    <script type="module" crossorigin src="./assets/index-CZ2BoNrr.js"></script>
+    <script type="module" crossorigin src="./assets/index-DTiJwyI7.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-C6BbHQC1.css">
   </head>
   <body>
+    <div id="boot-erreur" role="alertdialog" aria-modal="true" aria-labelledby="boot-titre" hidden>
+      <div class="boot-cadre">
+        <h1 id="boot-titre">Le jeu n’a pas pu démarrer.</h1>
+        <p>La CNL s’excuse : le matériel de ce poste ne s’entend pas avec le jeu. Recopiez ce message pour l’équipe.</p>
+        <pre id="boot-details"></pre>
+        <div class="boot-actions">
+          <button type="button" id="boot-reessayer"><span class="boot-touche" style="background:#5bd16b">A</span>Réessayer</button>
+          <button type="button" id="boot-compat"><span class="boot-touche" style="background:#ff5a4f">B</span>Jouer en compatibilité maximale</button>
+        </div>
+      </div>
+    </div>
     <div id="monde"></div>
     <div id="ui"></div>
   </body>
