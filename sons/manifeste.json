@@ -1,0 +1,2217 @@
+{
+ "version": 1,
+ "genere": "2026-12-21",
+ "formats": [
+  "ogg",
+  "m4a"
+ ],
+ "lots": [
+  "interface",
+  "jeu",
+  "evenements"
+ ],
+ "sons": {
+  "pas": {
+   "lot": "interface",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "pas-1",
+     "source": "488073",
+     "lufs": -23,
+     "crete": -2.1,
+     "duree": 0.45,
+     "centroide": 972,
+     "octets": {
+      "ogg": 2802,
+      "m4a": 4778
+     }
+    },
+    {
+     "fichier": "pas-2",
+     "source": "488070",
+     "lufs": -23.1,
+     "crete": -2.1,
+     "duree": 0.45,
+     "centroide": 422,
+     "octets": {
+      "ogg": 2826,
+      "m4a": 4830
+     }
+    },
+    {
+     "fichier": "pas-3",
+     "source": "488071",
+     "lufs": -24.1,
+     "crete": -2.1,
+     "duree": 0.417,
+     "centroide": 972,
+     "octets": {
+      "ogg": 2683,
+      "m4a": 4603
+     }
+    },
+    {
+     "fichier": "pas-4",
+     "source": "778568",
+     "lufs": -22,
+     "crete": -7.8,
+     "duree": 0.45,
+     "centroide": 3005,
+     "octets": {
+      "ogg": 2805,
+      "m4a": 4786
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 1.5,
+    "db": 2
+   }
+  },
+  "saut": {
+   "lot": "interface",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "saut-1",
+     "source": "493505",
+     "lufs": -18.5,
+     "crete": -2.1,
+     "duree": 0.587,
+     "centroide": 4144,
+     "octets": {
+      "ogg": 3621,
+      "m4a": 6035
+     }
+    },
+    {
+     "fichier": "saut-2",
+     "source": "777852",
+     "lufs": -22.9,
+     "crete": -2.1,
+     "duree": 0.183,
+     "centroide": 687,
+     "octets": {
+      "ogg": 1265,
+      "m4a": 2487
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 1,
+    "db": 1.5
+   }
+  },
+  "atterrissage": {
+   "lot": "interface",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "atterrissage-1",
+     "source": "540272",
+     "lufs": -21.9,
+     "crete": -2.1,
+     "duree": 0.308,
+     "centroide": 716,
+     "octets": {
+      "ogg": 2116,
+      "m4a": 3697
+     }
+    },
+    {
+     "fichier": "atterrissage-2",
+     "source": "504626",
+     "lufs": -19.3,
+     "crete": -2.1,
+     "duree": 0.845,
+     "centroide": 606,
+     "octets": {
+      "ogg": 5252,
+      "m4a": 8111
+     }
+    }
+   ]
+  },
+  "ui-survol": {
+   "lot": "interface",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "ui-survol",
+     "source": "478197",
+     "lufs": -27,
+     "crete": -2.4,
+     "duree": 0.04,
+     "centroide": 3441,
+     "octets": {
+      "ogg": 415,
+      "m4a": 1422
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0.5,
+    "db": 1
+   }
+  },
+  "ui-clic": {
+   "lot": "interface",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "ui-clic",
+     "source": "256116",
+     "lufs": -29.1,
+     "crete": -2.1,
+     "duree": 0.046,
+     "centroide": 4076,
+     "octets": {
+      "ogg": 794,
+      "m4a": 1436
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0.5,
+    "db": 1
+   }
+  },
+  "ui-ouvrir": {
+   "lot": "interface",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "ui-ouvrir",
+     "source": "352914",
+     "lufs": -25.6,
+     "crete": -2.1,
+     "duree": 0.55,
+     "centroide": 6716,
+     "octets": {
+      "ogg": 3820,
+      "m4a": 5659
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0.5,
+    "db": 1
+   }
+  },
+  "ui-fermer": {
+   "lot": "interface",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "ui-fermer",
+     "source": "123819",
+     "lufs": -23.4,
+     "crete": -2.1,
+     "duree": 0.236,
+     "centroide": 807,
+     "octets": {
+      "ogg": 1582,
+      "m4a": 3023
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0.5,
+    "db": 1
+   }
+  },
+  "toast": {
+   "lot": "interface",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "toast",
+     "source": "237106",
+     "lufs": -21,
+     "crete": -8.3,
+     "duree": 0.262,
+     "centroide": 8738,
+     "octets": {
+      "ogg": 1678,
+      "m4a": 3299
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0.3,
+    "db": 1
+   }
+  },
+  "chat": {
+   "lot": "interface",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "chat",
+     "source": "732209",
+     "lufs": -21,
+     "crete": -8.6,
+     "duree": 0.784,
+     "centroide": 1486,
+     "octets": {
+      "ogg": 5622,
+      "m4a": 7573
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0.3,
+    "db": 1
+   }
+  },
+  "combinaison": {
+   "lot": "interface",
+   "type": "boucle",
+   "gain": -14,
+   "variantes": [
+    {
+     "fichier": "combinaison",
+     "source": "788056",
+     "lufs": -24,
+     "raccord": 0.02,
+     "crete": -7.1,
+     "duree": 14,
+     "centroide": 1303,
+     "octets": {
+      "ogg": 101375,
+      "m4a": 146101
+     }
+    }
+   ],
+   "boucle": {
+    "debut": 0.1,
+    "fin": 14.1
+   }
+  },
+  "base": {
+   "lot": "interface",
+   "type": "boucle",
+   "gain": -6,
+   "variantes": [
+    {
+     "fichier": "base",
+     "source": "619320",
+     "lufs": -24,
+     "raccord": 0.02,
+     "crete": -10.4,
+     "duree": 6.3,
+     "centroide": 144,
+     "octets": {
+      "ogg": 59353,
+      "m4a": 67745
+     }
+    }
+   ],
+   "boucle": {
+    "debut": 0.1,
+    "fin": 6.4
+   }
+  },
+  "brosse-dents": {
+   "lot": "jeu",
+   "type": "boucle",
+   "gain": 2.3,
+   "variantes": [
+    {
+     "fichier": "brosse-dents",
+     "source": "119129",
+     "lufs": -24.3,
+     "raccord": 0.16,
+     "crete": -2,
+     "duree": 6.4,
+     "centroide": 3410,
+     "octets": {
+      "ogg": 54231,
+      "m4a": 68800
+     }
+    }
+   ],
+   "boucle": {
+    "debut": 0.1,
+    "fin": 6.5
+   }
+  },
+  "brosse-recurer": {
+   "lot": "jeu",
+   "type": "boucle",
+   "gain": 1.2,
+   "variantes": [
+    {
+     "fichier": "brosse-recurer",
+     "source": "674098",
+     "lufs": -22.2,
+     "raccord": 0.04,
+     "crete": -2,
+     "duree": 5.5,
+     "centroide": 5820,
+     "octets": {
+      "ogg": 45197,
+      "m4a": 59393
+     }
+    }
+   ],
+   "boucle": {
+    "debut": 0.1,
+    "fin": 5.6
+   }
+  },
+  "balai": {
+   "lot": "jeu",
+   "type": "boucle",
+   "gain": 1.9,
+   "variantes": [
+    {
+     "fichier": "balai",
+     "source": "118975",
+     "lufs": -22.9,
+     "raccord": 0.05,
+     "crete": -2,
+     "duree": 4,
+     "centroide": 6912,
+     "octets": {
+      "ogg": 29922,
+      "m4a": 43980
+     }
+    }
+   ],
+   "boucle": {
+    "debut": 0.1,
+    "fin": 4.1
+   }
+  },
+  "aspiration": {
+   "lot": "jeu",
+   "type": "boucle",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "aspiration",
+     "source": "50764",
+     "lufs": -20.5,
+     "raccord": 0.66,
+     "crete": -7.1,
+     "duree": 7.5,
+     "centroide": 820,
+     "octets": {
+      "ogg": 62506,
+      "m4a": 79731
+     }
+    }
+   ],
+   "boucle": {
+    "debut": 0.1,
+    "fin": 7.6
+   }
+  },
+  "sac-plein": {
+   "lot": "jeu",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "sac-plein",
+     "source": "422814",
+     "lufs": -16,
+     "crete": -8.4,
+     "duree": 0.344,
+     "centroide": 2006,
+     "octets": {
+      "ogg": 2481,
+      "m4a": 3906
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0,
+    "db": 0.5
+   }
+  },
+  "depot": {
+   "lot": "jeu",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "depot-1",
+     "source": "326304",
+     "lufs": -17,
+     "crete": -7.7,
+     "duree": 1.787,
+     "centroide": 9445,
+     "octets": {
+      "ogg": 10737,
+      "m4a": 15827
+     }
+    },
+    {
+     "fichier": "depot-2",
+     "source": "536803",
+     "lufs": -17,
+     "crete": -6.2,
+     "duree": 1.736,
+     "centroide": 156,
+     "octets": {
+      "ogg": 10319,
+      "m4a": 15431
+     }
+    }
+   ]
+  },
+  "poussiere": {
+   "lot": "jeu",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "poussiere-1",
+     "source": "442892",
+     "lufs": -22,
+     "crete": -4.2,
+     "duree": 0.205,
+     "centroide": 5729,
+     "octets": {
+      "ogg": 1418,
+      "m4a": 2841
+     }
+    },
+    {
+     "fichier": "poussiere-2",
+     "source": "651292",
+     "lufs": -22,
+     "crete": -4.4,
+     "duree": 0.366,
+     "centroide": 5907,
+     "octets": {
+      "ogg": 2519,
+      "m4a": 4149
+     }
+    },
+    {
+     "fichier": "poussiere-3",
+     "source": "560957",
+     "lufs": -22,
+     "crete": -7.2,
+     "duree": 0.52,
+     "centroide": 4613,
+     "octets": {
+      "ogg": 3333,
+      "m4a": 5438
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 2,
+    "db": 2
+   }
+  },
+  "remplissage": {
+   "lot": "jeu",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "remplissage",
+     "source": "117280",
+     "lufs": -26,
+     "crete": -2.1,
+     "duree": 0.287,
+     "centroide": 7629,
+     "octets": {
+      "ogg": 1344,
+      "m4a": 3523
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0,
+    "db": 0.5
+   },
+   "hauteur": 7
+  },
+  "pieces": {
+   "lot": "jeu",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "pieces-1",
+     "source": "343462",
+     "lufs": -19.2,
+     "crete": -2.1,
+     "duree": 0.164,
+     "centroide": 12037,
+     "octets": {
+      "ogg": 1820,
+      "m4a": 2570
+     }
+    },
+    {
+     "fichier": "pieces-2",
+     "source": "324760",
+     "lufs": -17,
+     "crete": -5.7,
+     "duree": 0.899,
+     "centroide": 9212,
+     "octets": {
+      "ogg": 6616,
+      "m4a": 8473
+     }
+    },
+    {
+     "fichier": "pieces-3",
+     "source": "630018",
+     "lufs": -18.2,
+     "crete": -2.1,
+     "duree": 0.777,
+     "centroide": 11614,
+     "octets": {
+      "ogg": 5659,
+      "m4a": 7672
+     }
+    }
+   ]
+  },
+  "achat": {
+   "lot": "jeu",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "achat-1",
+     "source": "209578",
+     "lufs": -17,
+     "crete": -3,
+     "duree": 1.445,
+     "centroide": 7036,
+     "octets": {
+      "ogg": 10013,
+      "m4a": 13145
+     }
+    },
+    {
+     "fichier": "achat-2",
+     "source": "728224",
+     "lufs": -17,
+     "crete": -4.3,
+     "duree": 1.331,
+     "centroide": 5801,
+     "octets": {
+      "ogg": 8487,
+      "m4a": 12254
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0.5,
+    "db": 1
+   }
+  },
+  "refus": {
+   "lot": "jeu",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "refus",
+     "source": "17468",
+     "lufs": -17,
+     "crete": -8.6,
+     "duree": 0.7,
+     "centroide": 2356,
+     "octets": {
+      "ogg": 4715,
+      "m4a": 6871
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0.3,
+    "db": 1
+   }
+  },
+  "emote": {
+   "lot": "jeu",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "emote",
+     "source": "19825",
+     "lufs": -17,
+     "crete": -13.5,
+     "duree": 0.881,
+     "centroide": 2571,
+     "octets": {
+      "ogg": 5483,
+      "m4a": 8367
+     }
+    }
+   ]
+  },
+  "joueur-arrive": {
+   "lot": "jeu",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "joueur-arrive",
+     "source": "701327",
+     "lufs": -17,
+     "crete": -8.6,
+     "duree": 0.572,
+     "centroide": 1818,
+     "octets": {
+      "ogg": 3511,
+      "m4a": 5826
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0.3,
+    "db": 1
+   }
+  },
+  "joueur-part": {
+   "lot": "jeu",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "joueur-part",
+     "source": "524205",
+     "lufs": -18.7,
+     "crete": -2.1,
+     "duree": 0.242,
+     "centroide": 1058,
+     "octets": {
+      "ogg": 2226,
+      "m4a": 3035
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0.3,
+    "db": 1
+   }
+  },
+  "robot": {
+   "lot": "jeu",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "robot",
+     "source": "264592",
+     "lufs": -17,
+     "crete": -2.1,
+     "duree": 1.319,
+     "centroide": 1022,
+     "octets": {
+      "ogg": 8895,
+      "m4a": 11906
+     }
+    }
+   ]
+  },
+  "succes": {
+   "lot": "jeu",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "succes",
+     "source": "321937",
+     "lufs": -17,
+     "crete": -10.9,
+     "duree": 2.707,
+     "centroide": 2777,
+     "octets": {
+      "ogg": 19918,
+      "m4a": 23392
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0,
+    "db": 0.5
+   }
+  },
+  "radio-jingle": {
+   "lot": "jeu",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "radio-jingle",
+     "source": "517659",
+     "lufs": -19.3,
+     "crete": -2.1,
+     "duree": 0.684,
+     "centroide": 7697,
+     "octets": {
+      "ogg": 4870,
+      "m4a": 6756
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0,
+    "db": 0.5
+   }
+  },
+  "radio-bip": {
+   "lot": "jeu",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "radio-bip",
+     "source": "321906",
+     "lufs": -19,
+     "crete": -11.4,
+     "duree": 0.181,
+     "centroide": 2000,
+     "octets": {
+      "ogg": 2154,
+      "m4a": 2525
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0,
+    "db": 0.5
+   }
+  },
+  "capsule-ramassee": {
+   "lot": "jeu",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "capsule-ramassee",
+     "source": "213396",
+     "lufs": -28,
+     "crete": -2.1,
+     "duree": 0.405,
+     "centroide": 7395,
+     "octets": {
+      "ogg": 2486,
+      "m4a": 4445
+     }
+    }
+   ]
+  },
+  "capsule-posee": {
+   "lot": "jeu",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "capsule-posee",
+     "source": "96138",
+     "lufs": -19.1,
+     "crete": -2.1,
+     "duree": 0.364,
+     "centroide": 1465,
+     "octets": {
+      "ogg": 2193,
+      "m4a": 4137
+     }
+    }
+   ]
+  },
+  "compression": {
+   "lot": "jeu",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "compression",
+     "source": "468094",
+     "lufs": -17,
+     "crete": -4.2,
+     "duree": 0.468,
+     "centroide": 170,
+     "octets": {
+      "ogg": 3070,
+      "m4a": 5020
+     }
+    }
+   ]
+  },
+  "outil-change": {
+   "lot": "jeu",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "outil-change-1",
+     "source": "94119",
+     "lufs": -24.9,
+     "crete": -2.1,
+     "duree": 0.196,
+     "centroide": 4560,
+     "octets": {
+      "ogg": 2046,
+      "m4a": 2805
+     }
+    },
+    {
+     "fichier": "outil-change-2",
+     "source": "193058",
+     "lufs": -19.6,
+     "crete": -2.1,
+     "duree": 0.239,
+     "centroide": 9427,
+     "octets": {
+      "ogg": 2662,
+      "m4a": 3080
+     }
+    }
+   ]
+  },
+  "amelioration": {
+   "lot": "jeu",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "amelioration",
+     "source": "875419",
+     "lufs": -17,
+     "crete": -2.7,
+     "duree": 0.885,
+     "centroide": 1901,
+     "octets": {
+      "ogg": 6102,
+      "m4a": 8438
+     }
+    }
+   ]
+  },
+  "construction": {
+   "lot": "jeu",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "construction-1",
+     "source": "614062",
+     "lufs": -17,
+     "crete": -11.1,
+     "duree": 1.029,
+     "centroide": 1682,
+     "octets": {
+      "ogg": 5910,
+      "m4a": 9539
+     }
+    },
+    {
+     "fichier": "construction-2",
+     "source": "98867",
+     "lufs": -17.5,
+     "crete": -2.1,
+     "duree": 0.755,
+     "centroide": 452,
+     "octets": {
+      "ogg": 5075,
+      "m4a": 7378
+     }
+    }
+   ]
+  },
+  "tapis": {
+   "lot": "jeu",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "tapis",
+     "source": "433743",
+     "lufs": -17,
+     "crete": -7.4,
+     "duree": 0.772,
+     "centroide": 3193,
+     "octets": {
+      "ogg": 4803,
+      "m4a": 7448
+     }
+    }
+   ]
+  },
+  "chargement-fusee": {
+   "lot": "jeu",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "chargement-fusee",
+     "source": "402501",
+     "lufs": -17,
+     "crete": -10.1,
+     "duree": 2.596,
+     "centroide": 2498,
+     "octets": {
+      "ogg": 15001,
+      "m4a": 22465
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0.5,
+    "db": 1
+   }
+  },
+  "fusee-bip": {
+   "lot": "evenements",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "fusee-bip",
+     "source": "536422",
+     "lufs": -16,
+     "crete": -4.9,
+     "duree": 0.122,
+     "centroide": 4081,
+     "octets": {
+      "ogg": 1762,
+      "m4a": 2161
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0,
+    "db": 0.3
+   }
+  },
+  "fusee-decollage": {
+   "lot": "evenements",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "fusee-decollage",
+     "source": "182794",
+     "lufs": -14.2,
+     "crete": -2.1,
+     "duree": 7.865,
+     "centroide": 612,
+     "octets": {
+      "ogg": 46628,
+      "m4a": 66733
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0.5,
+    "db": 0.5
+   }
+  },
+  "meteore-sifflement": {
+   "lot": "evenements",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "meteore-sifflement",
+     "source": "506313",
+     "lufs": -16,
+     "crete": -5.6,
+     "duree": 1.75,
+     "centroide": 1910,
+     "octets": {
+      "ogg": 10822,
+      "m4a": 15538
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0.5,
+    "db": 0.5
+   }
+  },
+  "meteore-impact": {
+   "lot": "evenements",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "meteore-impact-1",
+     "source": "372086",
+     "lufs": -15.1,
+     "crete": -2.1,
+     "duree": 3.2,
+     "centroide": 133,
+     "octets": {
+      "ogg": 16826,
+      "m4a": 26898
+     }
+    },
+    {
+     "fichier": "meteore-impact-2",
+     "source": "255527",
+     "lufs": -18.7,
+     "crete": -2.1,
+     "duree": 3.139,
+     "centroide": 44,
+     "octets": {
+      "ogg": 17147,
+      "m4a": 26408
+     }
+    }
+   ]
+  },
+  "meteore-craquement": {
+   "lot": "evenements",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "meteore-craquement-1",
+     "source": "426318",
+     "lufs": -20.2,
+     "crete": -2.1,
+     "duree": 2.663,
+     "centroide": 1554,
+     "octets": {
+      "ogg": 19653,
+      "m4a": 23744
+     }
+    },
+    {
+     "fichier": "meteore-craquement-2",
+     "source": "389618",
+     "lufs": -26.2,
+     "crete": -2.1,
+     "duree": 1.116,
+     "centroide": 893,
+     "octets": {
+      "ogg": 6651,
+      "m4a": 10412
+     }
+    }
+   ]
+  },
+  "meteore-secousse": {
+   "lot": "evenements",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "meteore-secousse",
+     "source": "719865",
+     "lufs": -13.7,
+     "crete": -2.1,
+     "duree": 4.688,
+     "centroide": 72,
+     "octets": {
+      "ogg": 25736,
+      "m4a": 40078
+     }
+    }
+   ]
+  },
+  "tempete-approche": {
+   "lot": "evenements",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "tempete-approche",
+     "source": "486558",
+     "lufs": -16.3,
+     "crete": -2.1,
+     "duree": 4.296,
+     "centroide": 52,
+     "octets": {
+      "ogg": 23102,
+      "m4a": 36285
+     }
+    }
+   ]
+  },
+  "tempete-rafale": {
+   "lot": "evenements",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "tempete-rafale-1",
+     "source": "346237",
+     "lufs": -17,
+     "crete": -4.9,
+     "duree": 2.556,
+     "centroide": 628,
+     "octets": {
+      "ogg": 15675,
+      "m4a": 22094
+     }
+    },
+    {
+     "fichier": "tempete-rafale-2",
+     "source": "683096",
+     "lufs": -17,
+     "crete": -5,
+     "duree": 1.435,
+     "centroide": 135,
+     "octets": {
+      "ogg": 8297,
+      "m4a": 12871
+     }
+    }
+   ]
+  },
+  "tempete-solaire": {
+   "lot": "evenements",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "tempete-solaire",
+     "source": "235431",
+     "lufs": -17,
+     "crete": -6.9,
+     "duree": 2.5,
+     "centroide": 1446,
+     "octets": {
+      "ogg": 14865,
+      "m4a": 21606
+     }
+    }
+   ]
+  },
+  "navette": {
+   "lot": "evenements",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "navette",
+     "source": "617902",
+     "lufs": -13.1,
+     "crete": -2.1,
+     "duree": 3.999,
+     "centroide": 129,
+     "octets": {
+      "ogg": 34853,
+      "m4a": 35109
+     }
+    }
+   ]
+  },
+  "alerte": {
+   "lot": "evenements",
+   "type": "effet",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "alerte",
+     "source": "465700",
+     "lufs": -16,
+     "crete": -5.6,
+     "duree": 2.397,
+     "centroide": 1577,
+     "octets": {
+      "ogg": 17875,
+      "m4a": 20885
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0,
+    "db": 0.5
+   }
+  },
+  "moteur-electrique": {
+   "lot": "evenements",
+   "type": "boucle",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "moteur-electrique",
+     "source": "700034",
+     "lufs": -20.5,
+     "raccord": 1,
+     "crete": -8.3,
+     "duree": 2,
+     "centroide": 354,
+     "octets": {
+      "ogg": 18444,
+      "m4a": 23666
+     }
+    }
+   ],
+   "boucle": {
+    "debut": 0.1,
+    "fin": 2.1
+   }
+  },
+  "moteur-camion": {
+   "lot": "evenements",
+   "type": "boucle",
+   "gain": 4.5,
+   "variantes": [
+    {
+     "fichier": "moteur-camion",
+     "source": "398675",
+     "lufs": -24.5,
+     "raccord": 0.04,
+     "crete": -2,
+     "duree": 8.6,
+     "centroide": 412,
+     "octets": {
+      "ogg": 68175,
+      "m4a": 92223
+     }
+    }
+   ],
+   "boucle": {
+    "debut": 0.1,
+    "fin": 8.7
+   }
+  },
+  "vent": {
+   "lot": "evenements",
+   "type": "boucle",
+   "gain": -1,
+   "variantes": [
+    {
+     "fichier": "vent",
+     "source": "117610",
+     "lufs": -24,
+     "raccord": 0.07,
+     "crete": -5.4,
+     "duree": 20,
+     "centroide": 554,
+     "octets": {
+      "ogg": 140846,
+      "m4a": 207373
+     }
+    }
+   ],
+   "boucle": {
+    "debut": 0.1,
+    "fin": 20.1
+   }
+  },
+  "klaxon-standard": {
+   "lot": "evenements",
+   "type": "klaxon",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "klaxon-standard",
+     "source": "434878",
+     "lufs": -17,
+     "crete": -6.8,
+     "duree": 0.575,
+     "centroide": 3250,
+     "octets": {
+      "ogg": 4022,
+      "m4a": 5854
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0,
+    "db": 0
+   }
+  },
+  "klaxon-sonnette": {
+   "lot": "evenements",
+   "type": "klaxon",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "klaxon-sonnette",
+     "source": "156064",
+     "lufs": -17.8,
+     "crete": -2.1,
+     "duree": 0.504,
+     "centroide": 9096,
+     "octets": {
+      "ogg": 3765,
+      "m4a": 5273
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0,
+    "db": 0
+   }
+  },
+  "klaxon-canard": {
+   "lot": "evenements",
+   "type": "klaxon",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "klaxon-canard",
+     "source": "418509",
+     "lufs": -18.4,
+     "crete": -2.1,
+     "duree": 0.235,
+     "centroide": 2272,
+     "octets": {
+      "ogg": 1591,
+      "m4a": 3077
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0,
+    "db": 0
+   }
+  },
+  "klaxon-trompette": {
+   "lot": "evenements",
+   "type": "klaxon",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "klaxon-trompette",
+     "source": "369912",
+     "lufs": -17,
+     "crete": -7.2,
+     "duree": 1.644,
+     "centroide": 1406,
+     "octets": {
+      "ogg": 11386,
+      "m4a": 14648
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0,
+    "db": 0
+   }
+  },
+  "klaxon-meuh": {
+   "lot": "evenements",
+   "type": "klaxon",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "klaxon-meuh",
+     "source": "59245",
+     "lufs": -17,
+     "crete": -7,
+     "duree": 1.716,
+     "centroide": 276,
+     "octets": {
+      "ogg": 10876,
+      "m4a": 15301
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0,
+    "db": 0
+   }
+  },
+  "klaxon-fanfare": {
+   "lot": "evenements",
+   "type": "klaxon",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "klaxon-fanfare",
+     "source": "388276",
+     "lufs": -17,
+     "crete": -8.1,
+     "duree": 2.889,
+     "centroide": 2244,
+     "octets": {
+      "ogg": 21568,
+      "m4a": 24929
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0,
+    "db": 0
+   }
+  },
+  "klaxon-bip-radio": {
+   "lot": "evenements",
+   "type": "klaxon",
+   "gain": 0,
+   "variantes": [
+    {
+     "fichier": "klaxon-bip-radio",
+     "source": "701326",
+     "lufs": -17,
+     "crete": -2.8,
+     "duree": 0.511,
+     "centroide": 1465,
+     "octets": {
+      "ogg": 3497,
+      "m4a": 5300
+     }
+    }
+   ],
+   "variation": {
+    "demiTons": 0,
+    "db": 0
+   }
+  }
+ },
+ "credits": {
+  "17468": {
+   "titre": "buzzer of car wash.wav",
+   "auteur": "cognito perceptu",
+   "page": "https://freesound.org/people/cognito%20perceptu/sounds/17468/",
+   "apercu": "https://cdn.freesound.org/previews/17/17468_57789-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "March 29th, 2006",
+   "verifie": "2026-12-21"
+  },
+  "19825": {
+   "titre": "Pfiff_whistle.wav",
+   "auteur": "tommorawe",
+   "page": "https://freesound.org/people/tommorawe/sounds/19825/",
+   "apercu": "https://cdn.freesound.org/previews/19/19825_75790-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "June 12th, 2006",
+   "verifie": "2026-12-21"
+  },
+  "50764": {
+   "titre": "Vacuum Cleaner 3.wav",
+   "auteur": "RutgerMuller",
+   "page": "https://freesound.org/people/RutgerMuller/sounds/50764/",
+   "apercu": "https://cdn.freesound.org/previews/50/50764_179538-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "March 28th, 2008",
+   "verifie": "2026-12-21"
+  },
+  "59245": {
+   "titre": "z-moo01.wav",
+   "auteur": "Zozzy",
+   "page": "https://freesound.org/people/Zozzy/sounds/59245/",
+   "apercu": "https://cdn.freesound.org/previews/59/59245_91975-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "August 23rd, 2008",
+   "verifie": "2026-12-21"
+  },
+  "94119": {
+   "titre": "ClipLoad2.wav",
+   "auteur": "BMacZero",
+   "page": "https://freesound.org/people/BMacZero/sounds/94119/",
+   "apercu": "https://cdn.freesound.org/previews/94/94119_1554918-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "April 5th, 2010",
+   "verifie": "2026-12-21"
+  },
+  "96138": {
+   "titre": "Thud3.wav",
+   "auteur": "BMacZero",
+   "page": "https://freesound.org/people/BMacZero/sounds/96138/",
+   "apercu": "https://cdn.freesound.org/previews/96/96138_1554918-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "May 6th, 2010",
+   "verifie": "2026-12-21"
+  },
+  "98867": {
+   "titre": "Iron Clang.wav",
+   "auteur": "Unstableuranium",
+   "page": "https://freesound.org/people/Unstableuranium/sounds/98867/",
+   "apercu": "https://cdn.freesound.org/previews/98/98867_1264424-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "June 13th, 2010",
+   "verifie": "2026-12-21"
+  },
+  "117280": {
+   "titre": "front tick.wav",
+   "auteur": "Alexsani",
+   "page": "https://freesound.org/people/Alexsani/sounds/117280/",
+   "apercu": "https://cdn.freesound.org/previews/117/117280_1440889-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "March 26th, 2011",
+   "verifie": "2026-12-21"
+  },
+  "117610": {
+   "titre": "wind_howl2_mono.wav",
+   "auteur": "swiftoid",
+   "page": "https://freesound.org/people/swiftoid/sounds/117610/",
+   "apercu": "https://cdn.freesound.org/previews/117/117610_854782-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "April 2nd, 2011",
+   "verifie": "2026-12-21"
+  },
+  "118975": {
+   "titre": "Straw Broom Sweeping Gentle.wav",
+   "auteur": "esperri",
+   "page": "https://freesound.org/people/esperri/sounds/118975/",
+   "apercu": "https://cdn.freesound.org/previews/118/118975_1990695-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "May 2nd, 2011",
+   "verifie": "2026-12-21"
+  },
+  "119129": {
+   "titre": "Brushing Teeth 1.wav",
+   "auteur": "esperri",
+   "page": "https://freesound.org/people/esperri/sounds/119129/",
+   "apercu": "https://cdn.freesound.org/previews/119/119129_1990695-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "May 3rd, 2011",
+   "verifie": "2026-12-21"
+  },
+  "123819": {
+   "titre": "cm_samples_book_close.wav",
+   "auteur": "assrel",
+   "page": "https://freesound.org/people/assrel/sounds/123819/",
+   "apercu": "https://cdn.freesound.org/previews/123/123819_885248-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "July 6th, 2011",
+   "verifie": "2026-12-21"
+  },
+  "156064": {
+   "titre": "bicycle bell.wav",
+   "auteur": "marcolo91",
+   "page": "https://freesound.org/people/marcolo91/sounds/156064/",
+   "apercu": "https://cdn.freesound.org/previews/156/156064_2365601-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "May 21st, 2012",
+   "verifie": "2026-12-21"
+  },
+  "182794": {
+   "titre": "Rocket Launch.flac",
+   "auteur": "qubodup",
+   "page": "https://freesound.org/people/qubodup/sounds/182794/",
+   "apercu": "https://cdn.freesound.org/previews/182/182794_71257-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "April 2nd, 2013",
+   "verifie": "2026-12-21"
+  },
+  "193058": {
+   "titre": "ratchet.wav",
+   "auteur": "Nomadyag",
+   "page": "https://freesound.org/people/Nomadyag/sounds/193058/",
+   "apercu": "https://cdn.freesound.org/previews/193/193058_2470629-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "July 2nd, 2013",
+   "verifie": "2026-12-21"
+  },
+  "209578": {
+   "titre": "Cash Register Purchase",
+   "auteur": "Zott820",
+   "page": "https://freesound.org/people/Zott820/sounds/209578/",
+   "apercu": "https://cdn.freesound.org/previews/209/209578_2558531-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "December 4th, 2013",
+   "verifie": "2026-12-21"
+  },
+  "213396": {
+   "titre": "SmallLatchClick.wav",
+   "auteur": "chewiesmissus",
+   "page": "https://freesound.org/people/chewiesmissus/sounds/213396/",
+   "apercu": "https://cdn.freesound.org/previews/213/213396_3156517-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "January 9th, 2014",
+   "verifie": "2026-12-21"
+  },
+  "235431": {
+   "titre": "Radio Static",
+   "auteur": "stondi",
+   "page": "https://freesound.org/people/stondi/sounds/235431/",
+   "apercu": "https://cdn.freesound.org/previews/235/235431_4190214-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "April 30th, 2014",
+   "verifie": "2026-12-21"
+  },
+  "237106": {
+   "titre": "sqeeeek_bell_ting1.wav",
+   "auteur": "sqeeeek",
+   "page": "https://freesound.org/people/sqeeeek/sounds/237106/",
+   "apercu": "https://cdn.freesound.org/previews/237/237106_4277312-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "May 8th, 2014",
+   "verifie": "2026-12-21"
+  },
+  "255527": {
+   "titre": "verydistantexplosion.wav",
+   "auteur": "Opticreep",
+   "page": "https://freesound.org/people/Opticreep/sounds/255527/",
+   "apercu": "https://cdn.freesound.org/previews/255/255527_4731953-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "November 22nd, 2014",
+   "verifie": "2026-12-21"
+  },
+  "256116": {
+   "titre": "Click.wav",
+   "auteur": "kwahmah_02",
+   "page": "https://freesound.org/people/kwahmah_02/sounds/256116/",
+   "apercu": "https://cdn.freesound.org/previews/256/256116_4486188-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "November 29th, 2014",
+   "verifie": "2026-12-21"
+  },
+  "264592": {
+   "titre": "servomotor.wav",
+   "auteur": "vacuumfan7072",
+   "page": "https://freesound.org/people/vacuumfan7072/sounds/264592/",
+   "apercu": "https://cdn.freesound.org/previews/264/264592_2884593-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "February 20th, 2015",
+   "verifie": "2026-12-21"
+  },
+  "321906": {
+   "titre": "Walkie Talkie - Roger Beep",
+   "auteur": "bruce965",
+   "page": "https://freesound.org/people/bruce965/sounds/321906/",
+   "apercu": "https://cdn.freesound.org/previews/321/321906_1755779-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "September 13th, 2015",
+   "verifie": "2026-12-21"
+  },
+  "321937": {
+   "titre": "Two Kazoo Fanfare.wav",
+   "auteur": "pel2na",
+   "page": "https://freesound.org/people/pel2na/sounds/321937/",
+   "apercu": "https://cdn.freesound.org/previews/321/321937_4665239-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "September 13th, 2015",
+   "verifie": "2026-12-21"
+  },
+  "324760": {
+   "titre": "coin drop on concrete",
+   "auteur": "PetervH",
+   "page": "https://freesound.org/people/PetervH/sounds/324760/",
+   "apercu": "https://cdn.freesound.org/previews/324/324760_5497409-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "October 12th, 2015",
+   "verifie": "2026-12-21"
+  },
+  "326304": {
+   "titre": "sandfall5.wav",
+   "auteur": "Wagna",
+   "page": "https://freesound.org/people/Wagna/sounds/326304/",
+   "apercu": "https://cdn.freesound.org/previews/326/326304_3271346-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "October 27th, 2015",
+   "verifie": "2026-12-21"
+  },
+  "343462": {
+   "titre": "Real Coin Drop",
+   "auteur": "Rocotilos",
+   "page": "https://freesound.org/people/Rocotilos/sounds/343462/",
+   "apercu": "https://cdn.freesound.org/previews/343/343462_1400623-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "April 20th, 2016",
+   "verifie": "2026-12-21"
+  },
+  "346237": {
+   "titre": "blowing.wav",
+   "auteur": "helhel",
+   "page": "https://freesound.org/people/helhel/sounds/346237/",
+   "apercu": "https://cdn.freesound.org/previews/346/346237_5150944-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "May 23rd, 2016",
+   "verifie": "2026-12-21"
+  },
+  "352914": {
+   "titre": "Paper slide",
+   "auteur": "Kingofgamers_cz",
+   "page": "https://freesound.org/people/Kingofgamers_cz/sounds/352914/",
+   "apercu": "https://cdn.freesound.org/previews/352/352914_1766783-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "August 27th, 2016",
+   "verifie": "2026-12-21"
+  },
+  "369912": {
+   "titre": "trumpet-E4",
+   "auteur": "germanio",
+   "page": "https://freesound.org/people/germanio/sounds/369912/",
+   "apercu": "https://cdn.freesound.org/previews/369/369912_6627281-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "December 4th, 2016",
+   "verifie": "2026-12-21"
+  },
+  "372086": {
+   "titre": "Distant Explosion",
+   "auteur": "Mr_KeybOred",
+   "page": "https://freesound.org/people/Mr_KeybOred/sounds/372086/",
+   "apercu": "https://cdn.freesound.org/previews/372/372086_6417448-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "January 1st, 2017",
+   "verifie": "2026-12-21"
+  },
+  "388276": {
+   "titre": "La cucaracha car Horn.wav",
+   "auteur": "csnmedia",
+   "page": "https://freesound.org/people/csnmedia/sounds/388276/",
+   "apercu": "https://cdn.freesound.org/previews/388/388276_926978-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "April 16th, 2017",
+   "verifie": "2026-12-21"
+  },
+  "389618": {
+   "titre": "Rock Tumble 2.wav",
+   "auteur": "_stubb",
+   "page": "https://freesound.org/people/_stubb/sounds/389618/",
+   "apercu": "https://cdn.freesound.org/previews/389/389618_6068748-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "April 25th, 2017",
+   "verifie": "2026-12-21"
+  },
+  "398675": {
+   "titre": "Engine, motor (loopable)",
+   "auteur": "Dominik_W",
+   "page": "https://freesound.org/people/Dominik_W/sounds/398675/",
+   "apercu": "https://cdn.freesound.org/previews/398/398675_4162229-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "August 1st, 2017",
+   "verifie": "2026-12-21"
+  },
+  "402501": {
+   "titre": "door, close, space hatch, hydrolic.wav",
+   "auteur": "pointparkcinema",
+   "page": "https://freesound.org/people/pointparkcinema/sounds/402501/",
+   "apercu": "https://cdn.freesound.org/previews/402/402501_7237186-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "September 17th, 2017",
+   "verifie": "2026-12-21"
+  },
+  "418509": {
+   "titre": "single quack from a duck",
+   "auteur": "Mikes-MultiMedia",
+   "page": "https://freesound.org/people/Mikes-MultiMedia/sounds/418509/",
+   "apercu": "https://cdn.freesound.org/previews/418/418509_5632532-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "February 18th, 2018",
+   "verifie": "2026-12-21"
+  },
+  "422814": {
+   "titre": "microwave beep.wav",
+   "auteur": "pinto0lucas",
+   "page": "https://freesound.org/people/pinto0lucas/sounds/422814/",
+   "apercu": "https://cdn.freesound.org/previews/422/422814_5017595-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "March 22nd, 2018",
+   "verifie": "2026-12-21"
+  },
+  "426318": {
+   "titre": "Rocks Falling.wav",
+   "auteur": "MTJohnson",
+   "page": "https://freesound.org/people/MTJohnson/sounds/426318/",
+   "apercu": "https://cdn.freesound.org/previews/426/426318_8522109-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "April 24th, 2018",
+   "verifie": "2026-12-21"
+  },
+  "433743": {
+   "titre": "roller conveyor 2 at the USS North Carolina",
+   "auteur": "ChrisReierson",
+   "page": "https://freesound.org/people/ChrisReierson/sounds/433743/",
+   "apercu": "https://cdn.freesound.org/previews/433/433743_7137750-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "June 25th, 2018",
+   "verifie": "2026-12-21"
+  },
+  "434878": {
+   "titre": "Car Honking",
+   "auteur": "MicktheMicGuy",
+   "page": "https://freesound.org/people/MicktheMicGuy/sounds/434878/",
+   "apercu": "https://cdn.freesound.org/previews/434/434878_3388578-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "July 17th, 2018",
+   "verifie": "2026-12-21"
+  },
+  "442892": {
+   "titre": "Shake",
+   "auteur": "qubodup",
+   "page": "https://freesound.org/people/qubodup/sounds/442892/",
+   "apercu": "https://cdn.freesound.org/previews/442/442892_71257-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "October 13th, 2018",
+   "verifie": "2026-12-21"
+  },
+  "465700": {
+   "titre": "German fire engine",
+   "auteur": "Breviceps",
+   "page": "https://freesound.org/people/Breviceps/sounds/465700/",
+   "apercu": "https://cdn.freesound.org/previews/465/465700_9159316-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "April 5th, 2019",
+   "verifie": "2026-12-21"
+  },
+  "468094": {
+   "titre": "Hydraulic press.wav",
+   "auteur": "artinstitute",
+   "page": "https://freesound.org/people/artinstitute/sounds/468094/",
+   "apercu": "https://cdn.freesound.org/previews/468/468094_3068343-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "May 2nd, 2019",
+   "verifie": "2026-12-21"
+  },
+  "478197": {
+   "titre": "Click_1.wav",
+   "auteur": "JonnyRuss01",
+   "page": "https://freesound.org/people/JonnyRuss01/sounds/478197/",
+   "apercu": "https://cdn.freesound.org/previews/478/478197_10233023-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "July 30th, 2019",
+   "verifie": "2026-12-21"
+  },
+  "486558": {
+   "titre": "thunder.rumble.loop.ogg",
+   "auteur": "xUMR",
+   "page": "https://freesound.org/people/xUMR/sounds/486558/",
+   "apercu": "https://cdn.freesound.org/previews/486/486558_5953161-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "September 28th, 2019",
+   "verifie": "2026-12-21"
+  },
+  "488070": {
+   "titre": "Footsteps_Gravel_Single_02.wav",
+   "auteur": "BenDrain",
+   "page": "https://freesound.org/people/BenDrain/sounds/488070/",
+   "apercu": "https://cdn.freesound.org/previews/488/488070_4763661-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "October 10th, 2019",
+   "verifie": "2026-12-21"
+  },
+  "488071": {
+   "titre": "Footsteps_Gravel_Single_03.wav",
+   "auteur": "BenDrain",
+   "page": "https://freesound.org/people/BenDrain/sounds/488071/",
+   "apercu": "https://cdn.freesound.org/previews/488/488071_4763661-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "October 10th, 2019",
+   "verifie": "2026-12-21"
+  },
+  "488073": {
+   "titre": "Footsteps_Gravel_Single_01.wav",
+   "auteur": "BenDrain",
+   "page": "https://freesound.org/people/BenDrain/sounds/488073/",
+   "apercu": "https://cdn.freesound.org/previews/488/488073_4763661-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "October 10th, 2019",
+   "verifie": "2026-12-21"
+  },
+  "493505": {
+   "titre": "Clothes Rustling Movement 13_22",
+   "auteur": "Joao_Janz",
+   "page": "https://freesound.org/people/Joao_Janz/sounds/493505/",
+   "apercu": "https://cdn.freesound.org/previews/493/493505_9961300-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "November 11th, 2019",
+   "verifie": "2026-12-21"
+  },
+  "504626": {
+   "titre": "BODY FALL - V HVY - DIRT",
+   "auteur": "leonelmail",
+   "page": "https://freesound.org/people/leonelmail/sounds/504626/",
+   "apercu": "https://cdn.freesound.org/previews/504/504626_4437257-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "January 30th, 2020",
+   "verifie": "2026-12-21"
+  },
+  "506313": {
+   "titre": "Falling Bomb.wav",
+   "auteur": "Daleonfire",
+   "page": "https://freesound.org/people/Daleonfire/sounds/506313/",
+   "apercu": "https://cdn.freesound.org/previews/506/506313_150886-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "February 18th, 2020",
+   "verifie": "2026-12-21"
+  },
+  "517659": {
+   "titre": "CHIMES - 6",
+   "auteur": "SamuelGremaud",
+   "page": "https://freesound.org/people/SamuelGremaud/sounds/517659/",
+   "apercu": "https://cdn.freesound.org/previews/517/517659_8031303-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "May 10th, 2020",
+   "verifie": "2026-12-21"
+  },
+  "524205": {
+   "titre": "Radio Sign Off / Squelch",
+   "auteur": "JovianSounds",
+   "page": "https://freesound.org/people/JovianSounds/sounds/524205/",
+   "apercu": "https://cdn.freesound.org/previews/524/524205_9561949-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "June 28th, 2020",
+   "verifie": "2026-12-21"
+  },
+  "536422": {
+   "titre": "Setting Electronic Timer 1 Beep",
+   "auteur": "Rudmer_Rotteveel",
+   "page": "https://freesound.org/people/Rudmer_Rotteveel/sounds/536422/",
+   "apercu": "https://cdn.freesound.org/previews/536/536422_4921277-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "September 24th, 2020",
+   "verifie": "2026-12-21"
+  },
+  "536803": {
+   "titre": "Stone.ogg",
+   "auteur": "egomassive",
+   "page": "https://freesound.org/people/egomassive/sounds/536803/",
+   "apercu": "https://cdn.freesound.org/previews/536/536803_1415754-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "September 27th, 2020",
+   "verifie": "2026-12-21"
+  },
+  "540272": {
+   "titre": "land a jump.wav",
+   "auteur": "zepurple",
+   "page": "https://freesound.org/people/zepurple/sounds/540272/",
+   "apercu": "https://cdn.freesound.org/previews/540/540272_11242864-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "October 19th, 2020",
+   "verifie": "2026-12-21"
+  },
+  "560957": {
+   "titre": "Shovel - Sand/Gravel/Snow",
+   "auteur": "Bricklover",
+   "page": "https://freesound.org/people/Bricklover/sounds/560957/",
+   "apercu": "https://cdn.freesound.org/previews/560/560957_8919922-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "February 28th, 2021",
+   "verifie": "2026-12-21"
+  },
+  "614062": {
+   "titre": "Heavy Metal Impact",
+   "auteur": "magnuswaker",
+   "page": "https://freesound.org/people/magnuswaker/sounds/614062/",
+   "apercu": "https://cdn.freesound.org/previews/614/614062_11537497-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "January 7th, 2022",
+   "verifie": "2026-12-21"
+  },
+  "617902": {
+   "titre": "Orbital Rocket Exhaust Close",
+   "auteur": "ImAFoley",
+   "page": "https://freesound.org/people/ImAFoley/sounds/617902/",
+   "apercu": "https://cdn.freesound.org/previews/617/617902_7117640-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "February 6th, 2022",
+   "verifie": "2026-12-21"
+  },
+  "619320": {
+   "titre": "Facility Hum Ambience Loopable",
+   "auteur": "aSuperiorPotato",
+   "page": "https://freesound.org/people/aSuperiorPotato/sounds/619320/",
+   "apercu": "https://cdn.freesound.org/previews/619/619320_7553999-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "February 12th, 2022",
+   "verifie": "2026-12-21"
+  },
+  "630018": {
+   "titre": "Singular Coin Dropping.wav",
+   "auteur": "Flem0527",
+   "page": "https://freesound.org/people/Flem0527/sounds/630018/",
+   "apercu": "https://cdn.freesound.org/previews/630/630018_12715066-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "April 25th, 2022",
+   "verifie": "2026-12-21"
+  },
+  "651292": {
+   "titre": "Digging in wet course sand (1)",
+   "auteur": "f3bbbo",
+   "page": "https://freesound.org/people/f3bbbo/sounds/651292/",
+   "apercu": "https://cdn.freesound.org/previews/651/651292_13486200-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "September 24th, 2022",
+   "verifie": "2026-12-21"
+  },
+  "674098": {
+   "titre": "Scrub Brush Cleaning.wav",
+   "auteur": "BSW04",
+   "page": "https://freesound.org/people/BSW04/sounds/674098/",
+   "apercu": "https://cdn.freesound.org/previews/674/674098_14386976-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "February 10th, 2023",
+   "verifie": "2026-12-21"
+  },
+  "683096": {
+   "titre": "Woosh",
+   "auteur": "florianreichelt",
+   "page": "https://freesound.org/people/florianreichelt/sounds/683096/",
+   "apercu": "https://cdn.freesound.org/previews/683/683096_6253486-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "April 8th, 2023",
+   "verifie": "2026-12-21"
+  },
+  "700034": {
+   "titre": "Electric Train Motor Idle - Loop (Queensland Rail InterCity Express).wav",
+   "auteur": "JotrainG",
+   "page": "https://freesound.org/people/JotrainG/sounds/700034/",
+   "apercu": "https://cdn.freesound.org/previews/700/700034_14219512-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "August 22nd, 2023",
+   "verifie": "2026-12-21"
+  },
+  "701326": {
+   "titre": "Walkie Talkie famous beep",
+   "auteur": "SEF7",
+   "page": "https://freesound.org/people/SEF7/sounds/701326/",
+   "apercu": "https://cdn.freesound.org/previews/701/701326_15203576-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "September 3rd, 2023",
+   "verifie": "2026-12-21"
+  },
+  "701327": {
+   "titre": "Walkie Talkie power on",
+   "auteur": "SEF7",
+   "page": "https://freesound.org/people/SEF7/sounds/701327/",
+   "apercu": "https://cdn.freesound.org/previews/701/701327_15203576-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "September 3rd, 2023",
+   "verifie": "2026-12-21"
+  },
+  "719865": {
+   "titre": "Rumble 1",
+   "auteur": "_--Q--_",
+   "page": "https://freesound.org/people/_--Q--_/sounds/719865/",
+   "apercu": "https://cdn.freesound.org/previews/719/719865_14597127-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "January 20th, 2024",
+   "verifie": "2026-12-21"
+  },
+  "728224": {
+   "titre": "cash register chching",
+   "auteur": "disman",
+   "page": "https://freesound.org/people/disman/sounds/728224/",
+   "apercu": "https://cdn.freesound.org/previews/728/728224_15719741-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "March 21st, 2024",
+   "verifie": "2026-12-21"
+  },
+  "732209": {
+   "titre": "Walkie Talkie Beep",
+   "auteur": "SoundBiterSFX",
+   "page": "https://freesound.org/people/SoundBiterSFX/sounds/732209/",
+   "apercu": "https://cdn.freesound.org/previews/732/732209_15857333-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "April 15th, 2024",
+   "verifie": "2026-12-21"
+  },
+  "777852": {
+   "titre": "Plastic_Backpack_Medium_Movement_01",
+   "auteur": "BlondPanda",
+   "page": "https://freesound.org/people/BlondPanda/sounds/777852/",
+   "apercu": "https://cdn.freesound.org/previews/777/777852_8927049-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "December 22nd, 2024",
+   "verifie": "2026-12-21"
+  },
+  "778568": {
+   "titre": "Steps_Fine_Snow_Or_Sand_Strong_29",
+   "auteur": "BlondPanda",
+   "page": "https://freesound.org/people/BlondPanda/sounds/778568/",
+   "apercu": "https://cdn.freesound.org/previews/778/778568_8927049-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "December 22nd, 2024",
+   "verifie": "2026-12-21"
+  },
+  "788056": {
+   "titre": "Masked_Breathing_Loop",
+   "auteur": "Mediasaur",
+   "page": "https://freesound.org/people/Mediasaur/sounds/788056/",
+   "apercu": "https://cdn.freesound.org/previews/788/788056_10164671-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "February 6th, 2025",
+   "verifie": "2026-12-21"
+  },
+  "875419": {
+   "titre": "MOTRSrvo_Robotic Servo Short Arm Movement",
+   "auteur": "harrisonlace",
+   "page": "https://freesound.org/people/harrisonlace/sounds/875419/",
+   "apercu": "https://cdn.freesound.org/previews/875/875419_9839964-hq.mp3",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "publie": "October 20th, 2026",
+   "verifie": "2026-12-21"
+  }
+ }
+}
