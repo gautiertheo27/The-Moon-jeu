@@ -1,4 +1,4 @@
-import{G as me,a as q,V as w,S as re,v as H,aO as he,aP as ve,aQ as de,U as pe,k as B,P as ge,y as be,I as xe,D as oe,A as J,u as ye,s as ie,Q as we,aJ as Me}from"./three-CoYwrZHu.js";import{s as D,C as I}from"./world-DNHKzG2b.js";import{r as Qe}from"./world-DNHKzG2b.js";import{e as Ee}from"./sol-base-DpF3GcQS.js";import"./index-zAOU2QNd.js";const Ae=.72,V=(o,t,f)=>{const l=Math.max(0,Math.min(1,(f-o)/(t-o)));return l*l*(3-2*l)},Te=`
+import{G as me,a as q,V as w,S as re,v as H,aO as he,aP as ve,aQ as de,U as pe,k as B,P as ge,y as be,I as xe,D as oe,A as J,u as ye,s as ie,Q as we,aJ as Me}from"./three-CoYwrZHu.js";import{s as D,C as I}from"./world-Ct_my4HD.js";import{r as Qe}from"./world-Ct_my4HD.js";import{e as Ee}from"./sol-base-CF3PDiCw.js";import"./index-niogGZOO.js";const Ae=.72,V=(o,t,f)=>{const l=Math.max(0,Math.min(1,(f-o)/(t-o)));return l*l*(3-2*l)},Te=`
   varying vec3 vDir;
   void main() {
     vDir = normalize(position);
