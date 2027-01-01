@@ -1196,25 +1196,6 @@
     }
    ]
   },
-  "navette": {
-   "lot": "evenements",
-   "type": "effet",
-   "gain": 0,
-   "variantes": [
-    {
-     "fichier": "navette",
-     "source": "617902",
-     "lufs": -13.1,
-     "crete": -2.1,
-     "duree": 3.999,
-     "centroide": 129,
-     "octets": {
-      "ogg": 34853,
-      "m4a": 35109
-     }
-    }
-   ]
-  },
   "alerte": {
    "lot": "evenements",
    "type": "effet",
