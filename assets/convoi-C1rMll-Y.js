@@ -1,0 +1,1 @@
+import{dr as u}from"./index-CtKV7m39.js";function t(e){const n=u("div",{class:"convoi-hud",role:"status",hidden:!0});e.append(n);let o=null;return{el:n,maj(r){r!==o&&(o=r,n.textContent=r??"",n.hidden=r===null)},detruire(){n.remove()}}}export{t as monterConvoiHud};
